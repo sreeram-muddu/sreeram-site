@@ -52,8 +52,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <head>
         <HeadContent />
       </head>
-      <body className="bg-gray-50 text-gray-900 antialiased">
-        <Header />
+      <body className="bg-white text-gray-900 antialiased font-sans">
         <main>{children}</main>
         <Scripts />
       </body>
