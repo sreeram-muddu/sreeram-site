@@ -1,7 +1,5 @@
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 
-import Header from '../components/Header'
-
 import appCss from '../styles.css?url'
 
 export const Route = createRootRoute({
@@ -15,11 +13,11 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'Sreeram Muddu - Software Engineer',
+        title: 'Sreeram Muddu — Software Engineer',
       },
       {
         name: 'description',
-        content: 'Senior Software Engineer specializing in React, TypeScript, and web development.',
+        content: 'Senior Software Engineer crafting exceptional digital experiences with React, TypeScript, and modern web technologies.',
       },
     ],
     links: [
@@ -38,7 +36,7 @@ export const Route = createRootRoute({
       },
       {
         rel: 'stylesheet',
-        href: 'https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap',
+        href: 'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap',
       },
     ],
   }),
@@ -46,13 +44,13 @@ export const Route = createRootRoute({
   shellComponent: RootDocument,
 })
 
-function RootDocument({ children }: { children: React.ReactNode }) {
+function RootDocument({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <head>
         <HeadContent />
       </head>
-      <body className="bg-white text-gray-900 antialiased font-sans">
+      <body className="bg-noir text-cream antialiased selection:bg-champagne/20 selection:text-champagne">
         <main>{children}</main>
         <Scripts />
       </body>
