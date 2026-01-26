@@ -13,11 +13,15 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'Sreeram Muddu — Software Engineer',
+        title: 'Muddu — Paper Portfolio',
       },
       {
         name: 'description',
         content: 'Senior Software Engineer crafting exceptional digital experiences with React, TypeScript, and modern web technologies.',
+      },
+      {
+        name: 'theme-color',
+        content: '#0c0c0c',
       },
     ],
     links: [
@@ -50,8 +54,8 @@ function RootDocument({ children }: Readonly<{ children: React.ReactNode }>) {
       <head>
         <HeadContent />
       </head>
-      <body className="bg-noir text-cream antialiased selection:bg-champagne/20 selection:text-champagne">
-        <main>{children}</main>
+      <body className="bg-bg-primary text-text-primary antialiased">
+        {children}
         <Scripts />
       </body>
     </html>
