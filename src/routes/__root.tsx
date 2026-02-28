@@ -13,15 +13,15 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'Muddu — Paper Portfolio',
+        title: 'The Great Rebalancing — When AI Came for the Engineers',
       },
       {
         name: 'description',
-        content: 'Senior Software Engineer crafting exceptional digital experiences with React, TypeScript, and modern web technologies.',
+        content: 'A real WhatsApp conversation between friends in the US and India about AI layoffs, job security, and the future of work — transformed into an interactive article built with the very AI tools they discuss.',
       },
       {
         name: 'theme-color',
-        content: '#0c0c0c',
+        content: '#0b0b10',
       },
     ],
     links: [
